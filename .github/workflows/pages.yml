@@ -1,3 +1,5 @@
+# Requiere, una sola vez, activar Pages en el repositorio con
+# Settings -> Pages -> Build and deployment -> Source: GitHub Actions.
 name: Desplegar en GitHub Pages
 
 on:
